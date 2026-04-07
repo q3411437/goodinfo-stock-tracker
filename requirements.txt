@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+selenium
+matplotlib
+pandas
+lxml
